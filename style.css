@@ -1,0 +1,609 @@
+html, body {
+  height: 100%;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  padding: 40px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#grande {
+  height: 83vh;
+  background-color: transparent;
+  border: solid 1px transparent;
+  border-bottom-color: white;
+}
+
+header {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  height: 8vh;
+  background-color: transparent;
+  border: solid 1px transparent;
+  border-bottom-color: white;
+  opacity: 80%;
+  font-family: "Poppins", sans-serif;
+}
+
+#nome-header {
+  opacity: 60%;
+}
+
+#top {
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.teste {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+#theme-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.2s;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+#pai {
+  padding-top: 100px;
+  display: flex;
+}
+
+#eu {
+  font-family: "Poppins", sans-serif;
+  width: 700px;
+  margin-left: 100px;
+  padding-top: 10vh;
+  font-size: 40px;
+}
+
+p {
+  font-size: 60px;
+}
+
+#img {
+  border-radius: 1000px;
+  height: 300px;
+  margin-left: 250px;
+}
+
+.butau {
+  color: white;
+  background-color: #000;
+  border-radius: 50px;
+  width: 20%;
+  height: 40px;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.butau:hover {
+  transform: scale(1.05);
+}
+
+.a {
+  color: white;
+}
+
+#sobre-mim {
+  background-color: transparent;
+  border: solid 1px transparent;
+  border-bottom-color: white;
+  padding-left: 15%;
+  padding-top: 15vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.tilt {
+  font-size: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+#text {
+  margin-top: 40px;
+  margin-left: 90px;
+  border-radius: 0%;
+  width: 800px;
+  height: auto;
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  white-space: pre-line;
+}
+
+#Skills {
+  padding-left: 10%;
+  padding-top: 10vh;
+  border: solid 1px transparent;
+  border-bottom-color: white;
+  height: 100vh;
+}
+
+#abilidades {
+  width: 60%;
+  height: 60vh;
+  border: solid 1px transparent;
+  border-color: white;
+  margin-top: 10vh;
+  margin-left: 10%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#abilidades img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+#projetos {
+  padding-left: 10%;
+  padding-top: 10vh;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 5vh;
+  margin-left: 10%;
+  width: 80%;
+}
+
+.project {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid white;
+  transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.project:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.project img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.project h3 {
+  margin: 10px 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.project p {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+.project a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 10px;
+  background-color: white;
+  color: black;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+.project a:hover {
+  background-color: #ccc;
+  transform: scale(1.05);
+}
+
+#contatos {
+  background-color: transparent;
+  padding-left: 15%;
+  padding-top: 15vh;
+  font-family: "Poppins", sans-serif;
+}
+
+#form {
+  margin-top: 40px;
+  margin-left: 90px;
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#form label {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: white;
+}
+
+#form input, #form textarea {
+  padding: 10px;
+  border: 1px solid white;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  transition: border-color 0.3s, background-color 0.3s, color 0.3s;
+}
+
+#form textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+#menssagem {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: rgba(0, 255, 0, 0.2);
+  border: 1px solid green;
+  border-radius: 5px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  text-align: center;
+}
+
+.dark-mode {
+  background-color: #000;
+  color: white;
+}
+
+.dark-mode #particles-js {
+  background-color: #000;
+}
+
+.dark-mode header {
+  border-bottom-color: white;
+}
+
+.dark-mode #sobre-mim, .dark-mode #Skills, .dark-mode #projetos, .dark-mode #contatos {
+  border-bottom-color: white;
+}
+
+.dark-mode .project {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: white;
+}
+
+.dark-mode #form input, .dark-mode #form textarea {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: white;
+  color: white;
+}
+
+.dark-mode .butau {
+  background-color: #000;
+  color: white;
+}
+
+.dark-mode .project a {
+  background-color: white;
+  color: black;
+}
+
+.dark-mode .butau {
+  background-color: white;
+  color: black; 
+}
+.dark-mode .butau .a {
+  color: black;
+}
+
+
+.light-mode {
+  background-color: #fff;
+  color: #000;
+}
+
+.light-mode #particles-js {
+  background-color: #fff;
+}
+
+.light-mode header {
+  border-bottom-color: #000;
+}
+
+.light-mode #sobre-mim, .light-mode #Skills, .light-mode #projetos, .light-mode #contatos {
+  border-bottom-color: #000;
+}
+
+.light-mode #grande {
+  border-bottom-color: #000; 
+}
+
+.light-mode .project {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-color: #000;
+}
+
+.light-mode #form input, .light-mode #form textarea {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-color: #000;
+  color: #000;
+}
+
+.light-mode .butau {
+  background-color: #000;
+  color: white;
+}
+
+.light-mode .project a {
+  background-color: #000;
+  color: white;
+}
+
+.light-mode a, .light-mode #nome-header a {
+  color: #000;
+}
+
+.light-mode #theme-toggle {
+  color: #000;
+}
+
+.light-mode #form label {
+  color: #000;
+}
+
+.light-mode #eu {
+  color: #000;
+}
+
+.light-mode #eu p {
+  color: #000;
+}
+
+.light-mode #sobre-mim .tilt, .light-mode #sobre-mim #text {
+  color: #000;
+}
+
+.light-mode #sobre-mim {
+  border-bottom-color: #000;
+}
+
+.light-mode #Skills .tilt {
+  color: #000;
+}
+
+.light-mode #Skills #abilidades {
+  border-color: #000;
+}
+
+.light-mode .butau .a {
+  color: white !important;
+}
+
+
+@media (max-width: 1200px) {
+  #eu {
+    width: 500px;
+    margin-left: 50px;
+    font-size: 35px;
+  }
+  p {
+    font-size: 50px;
+  }
+  #img {
+    height: 250px;
+    margin-left: 150px;
+  }
+  #text {
+    width: 600px;
+    margin-left: 50px;
+  }
+  #abilidades {
+    width: 70%;
+    margin-left: 5%;
+  }
+  .projects {
+    width: 90%;
+    margin-left: 5%;
+  }
+  #form {
+    width: 600px;
+    margin-left: 50px;
+  }
+}
+
+@media (max-width: 1024px) {
+  #eu {
+    width: 400px;
+    margin-left: 30px;
+    font-size: 30px;
+  }
+  p {
+    font-size: 45px;
+  }
+  #img {
+    height: 200px;
+    margin-left: 100px;
+  }
+  #text {
+    width: 500px;
+    margin-left: 30px;
+    font-size: 18px;
+  }
+  #abilidades {
+    width: 80%;
+    margin-left: 0;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+  .projects {
+    width: 95%;
+    margin-left: 0;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+  #form {
+    width: 500px;
+    margin-left: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 20px;
+  }
+  #top {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .teste {
+    flex-direction: column;
+    gap: 10px;
+  }
+  #pai {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 50px;
+  }
+  #eu {
+    width: auto;
+    margin: 0;
+    padding-top: 5vh;
+    font-size: 25px;
+  }
+  p {
+    font-size: 35px;
+  }
+  #img {
+    height: 150px;
+    margin: 20px 0;
+  }
+  .butau {
+    width: 50%;
+  }
+  #sobre-mim {
+    padding-left: 5%;
+    padding-top: 10vh;
+  }
+  .tilt {
+    font-size: 30px;
+  }
+  #text {
+    width: auto;
+    margin: 20px 0;
+    height: auto;
+    font-size: 16px;
+  }
+  #Skills {
+    padding-left: 5%;
+    padding-top: 5vh;
+    height: auto;
+  }
+  #abilidades {
+    width: 90%;
+    height: auto;
+    margin-top: 5vh;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+  }
+  #projetos {
+    padding-left: 5%;
+    padding-top: 5vh;
+  }
+  .projects {
+    width: 90%;
+    margin: 5vh 0 0 0;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  #contatos {
+    padding-left: 5%;
+    padding-top: 10vh;
+  }
+  #form {
+    width: auto;
+    margin: 20px 0;
+  }
+  #form label {
+    font-size: 16px;
+  }
+  #form input, #form textarea {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    padding: 10px;
+  }
+  #eu {
+    font-size: 20px;
+  }
+  p {
+    font-size: 25px;
+  }
+  #img {
+    height: 120px;
+  }
+  .butau {
+    width: 70%;
+  }
+  .tilt {
+    font-size: 25px;
+  }
+  #text {
+    font-size: 14px;
+  }
+  #abilidades {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, 1fr);
+  }
+  .projects {
+    grid-template-columns: 1fr;
+  }
+  #form label {
+    font-size: 14px;
+  }
+  #form input, #form textarea {
+    font-size: 12px;
+  }
+}
